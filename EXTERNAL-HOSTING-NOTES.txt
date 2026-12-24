@@ -1,0 +1,9 @@
+Legate Advisory — source export of published version 9
+
+This archive is a source-code backup, not a ready-to-upload static Cloudflare Pages website. It includes the homepage, Careers, styles, images, forms and server routes.
+
+The live site currently uses ChatGPT Sites hosting with D1, R2 and platform-managed authentication. To move to a different provider, configure its database and private file storage, replace platform-specific authentication with a secure equivalent, configure secrets and migrations, and verify the forms and owner-only inbox before publishing. Do not deploy this source unchanged as a public external site. Existing submissions, uploaded resumes, secrets and database records are not included.
+
+Uploading a ZIP to a free hosting plan does not register an independent .com or .in domain. A provider subdomain is usually assigned, subject to availability and provider terms.
+
+Current live site: https://legate-advisory.auroradegu49.chatgpt.site/

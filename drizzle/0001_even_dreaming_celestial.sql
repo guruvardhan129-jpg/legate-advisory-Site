@@ -1,0 +1,1 @@
+ALTER TABLE `enquiries` ADD `meeting_at` integer;
